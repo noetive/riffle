@@ -3,7 +3,7 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/logo/riffle-on-dark.png">
-    <img alt="Riffle" src=".github/logo/riffle-on-light.png" width="440">
+    <img alt="Riffle" src=".github/logo/riffle-on-light.png" width="480">
   </picture>
 </h1>
 
